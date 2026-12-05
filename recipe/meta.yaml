@@ -1,13 +1,13 @@
 {% set name = "shillelagh" %}
-{% set version = "1.4.5" %}
+{% set version = "1.4.6" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/shillelagh-{{ version }}.tar.gz
-  sha256: d22b5f6e357c0d34820179e9d62ac3ed8a7b46f996dd42071c6362e4746a9029
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/shillelagh-{{ version }}.tar.gz
+  sha256: 7c3fe1a18a2e478d6b3cd2a34daae44fdf22e32ea75f38bc931cf1b355a63c8d
 
 build:
   noarch: python
@@ -46,7 +46,7 @@ requirements:
     - typing_extensions >=3.7.4.3
     - yarl >=1.8.1
     - python >={{ python_min }}
-    - importlib-metadata 
+    - importlib-metadata
     - apsw >=3.43.2.0
     - python-dateutil >=2.8.1
     - requests >=2.31.0
@@ -182,6 +182,31 @@ requirements:
     # - pre-commit >=2.13.0
     # - pip-tools >=6.4.0
     # - pip-compile-multi >=2.6.3
+    # - html5lib >=1.1
+    # - google-auth >=1.23.0
+    # - freezegun >=1.1.0
+    # - flake8-pyproject >=1.2.3
+    # - dill >=0.3.6
+    # - codespell >=2.1.0
+    # - beautifulsoup4 >=4.11.1
+    # - PyYAML >=5.4
+    # - uv >=0.9.0
+    # - sphinx >=4.0.1
+    # - ruff >=0.3.7
+    # - requests-mock >=1.8.0
+    # - python_dateutil >=2.8.1
+    # - python-jsonpath >=0.10.3
+    # - python-graphql-client >=0.4.3
+    # - pytest-mock >=3.5.1
+    # - pytest-integration ==0.2.2
+    # - pytest-cov >=2.11.1
+    # - pytest >=7.2.0
+    # - pyopenssl >=24.0.0
+    # - pylint >=2.16.2
+    # - pyfakefs >=4.3.3
+    # - pre-commit >=2.13.0
+    # - pip-tools >=6.4.0
+    # - pip-compile-multi >=3.3.2
     # - html5lib >=1.1
     # - google-auth >=1.23.0
     # - freezegun >=1.1.0
